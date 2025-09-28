@@ -1,0 +1,143 @@
+.footer-principal {
+    background-color: #ffffff;
+    color: #333;
+    padding: 40px 80px 20px 80px;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #f0f0f0;
+
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer-seccion {
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-tienda {
+    flex: 1.5;
+}
+
+.footer-titulo {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.footer-descripcion {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.footer-contacto,
+.footer-lista-enlaces,
+.footer-servicios-rapidos,
+.footer-politicas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contacto-icono,
+.servicio-icono {
+    margin-right: 8px;
+    font-size: 15px;
+    vertical-align: middle;
+    color: #555;
+}
+
+.contacto-item,
+.servicio-item {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.footer-lista-enlaces li {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+.footer-lista-enlaces a,
+.footer-politicas a {
+    text-decoration: none;
+    color: #666;
+    transition: color 0.2s;
+}
+
+.footer-lista-enlaces a:hover,
+.footer-politicas a:hover {
+    color: #007bff;
+}
+
+.footer-redes-sociales {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.redes-icono {
+    font-size: 20px;
+    color: #666;
+    transition: color 0.2s;
+}
+
+.footer-redes-sociales a:hover .redes-icono {
+    color: #007bff;
+}
+
+.footer-divisor {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+.footer-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #666;
+}
+
+.footer-derechos {
+    margin: 0;
+}
+
+.footer-politicas {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .footer-principal {
+        padding: 30px 20px 15px 20px;
+    }
+
+    .footer-contenido {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-pie {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .footer-politicas {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

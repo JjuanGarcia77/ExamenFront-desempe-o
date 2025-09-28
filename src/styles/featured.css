@@ -1,0 +1,116 @@
+.featured {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: #fff;
+    max-width: 1200px;    
+    margin: 0 auto;
+}
+
+.featured h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.featured p {
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;           
+    align-items: stretch; 
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.card-info {
+    padding: 1rem 1.25rem;
+    text-align: left;
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-info .category {
+    font-size: 0.8rem;
+    text-transform: capitalize;
+    color: #666;
+}
+
+.card-info h3 {
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.rating {
+    color: #ffb400;
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #000;
+    font-size: 1.1rem;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 0.9rem;
+    margin-left: 0.5rem;
+}
+
+.btn-agregar {
+    align-self: flex-end;
+    margin-top: 1rem;
+    padding: 0.5rem 1.2rem;
+    background: #0a0a23;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-agregar:hover {
+    background: #1a1a40;
+}
+
+.btn-ver-todos {
+    margin-top: 4rem;
+}
+
+.btn-ver-todos button {
+    padding: 0.6rem 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+}
